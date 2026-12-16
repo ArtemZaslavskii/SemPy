@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BookDialog</class>
+ <widget class="QDialog" name="BookDialog">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>650</width><height>590</height></rect></property>
+  <property name="windowTitle"><string>Карточка книги</string></property>
+  <layout class="QVBoxLayout" name="dialogLayout">
+   <item><widget class="QLabel" name="dialogTitle"><property name="text"><string>Карточка книги</string></property><property name="styleSheet"><string>font-size: 18px; font-weight: bold; color: #23445f;</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="bodyLayout">
+     <item>
+      <layout class="QFormLayout" name="formLayout">
+       <item row="0" column="0"><widget class="QLabel" name="titleLabel"><property name="text"><string>Название*:</string></property></widget></item>
+       <item row="0" column="1"><widget class="QLineEdit" name="titleEdit"/></item>
+       <item row="1" column="0"><widget class="QLabel" name="authorLabel"><property name="text"><string>Автор*:</string></property></widget></item>
+       <item row="1" column="1"><widget class="QLineEdit" name="authorEdit"/></item>
+       <item row="2" column="0"><widget class="QLabel" name="genreLabel"><property name="text"><string>Жанр:</string></property></widget></item>
+       <item row="2" column="1"><widget class="QLineEdit" name="genreEdit"/></item>
+       <item row="3" column="0"><widget class="QLabel" name="yearLabel"><property name="text"><string>Год:</string></property></widget></item>
+       <item row="3" column="1"><widget class="QSpinBox" name="yearSpin"/></item>
+       <item row="4" column="0"><widget class="QLabel" name="isbnLabel"><property name="text"><string>ISBN:</string></property></widget></item>
+       <item row="4" column="1"><widget class="QLineEdit" name="isbnEdit"/></item>
+       <item row="5" column="0"><widget class="QLabel" name="quantityLabel"><property name="text"><string>Количество:</string></property></widget></item>
+       <item row="5" column="1"><widget class="QSpinBox" name="quantitySpin"/></item>
+       <item row="6" column="0"><widget class="QLabel" name="descriptionTitle"><property name="text"><string>Описание:</string></property></widget></item>
+       <item row="6" column="1"><widget class="QTextEdit" name="descriptionEdit"><property name="maximumSize"><size><width>360</width><height>130</height></size></property></widget></item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="coverLayout">
+       <item><widget class="QLabel" name="coverLabel"><property name="minimumSize"><size><width>170</width><height>230</height></size></property><property name="maximumSize"><size><width>190</width><height>250</height></size></property><property name="text"><string>Нет обложки</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string>background: #edf2f5; border: 1px solid #9aabb8;</string></property></widget></item>
+       <item><widget class="QPushButton" name="coverButton"><property name="text"><string>Выбрать обложку</string></property></widget></item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonsLayout">
+     <item><spacer name="buttonSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item><widget class="QPushButton" name="saveButton"><property name="text"><string>Сохранить</string></property></widget></item>
+     <item><widget class="QPushButton" name="cancelButton"><property name="text"><string>Отмена</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

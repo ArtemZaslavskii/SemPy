@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>1120</width><height>760</height></rect></property>
+  <property name="windowTitle"><string>Библиотека — учёт книг</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item><widget class="QLabel" name="headerLabel"><property name="text"><string>БИБЛИОТЕКА | Система учёта книг</string></property><property name="styleSheet"><string>font-size: 22px; font-weight: bold; color: #23445f; padding: 8px;</string></property></widget></item>
+    <item>
+     <layout class="QHBoxLayout" name="searchLayout">
+      <item><widget class="QLineEdit" name="searchEdit"><property name="placeholderText"><string>Поиск по названию, автору или ISBN (Ctrl+F)</string></property></widget></item>
+      <item><widget class="QComboBox" name="genreCombo"><item><property name="text"><string>Все жанры</string></property></item></widget></item>
+      <item><widget class="QComboBox" name="availabilityCombo"><item><property name="text"><string>Все</string></property></item><item><property name="text"><string>Есть в наличии</string></property></item><item><property name="text"><string>Нет в наличии</string></property></item></widget></item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="buttonLayout">
+      <item><widget class="QPushButton" name="addButton"><property name="text"><string>＋ Добавить</string></property></widget></item>
+      <item><widget class="QPushButton" name="editButton"><property name="text"><string>Изменить</string></property></widget></item>
+      <item><widget class="QPushButton" name="deleteButton"><property name="text"><string>Удалить</string></property></widget></item>
+      <item><widget class="QPushButton" name="issueButton"><property name="text"><string>Выдать</string></property></widget></item>
+      <item><widget class="QPushButton" name="refreshButton"><property name="text"><string>Обновить (F5)</string></property></widget></item>
+      <item><widget class="QPushButton" name="exportButton"><property name="text"><string>Экспорт CSV</string></property></widget></item>
+     </layout>
+    </item>
+    <item><widget class="QTabWidget" name="tabWidget">
+     <widget class="QWidget" name="catalogTab"><attribute name="title"><string>Каталог книг</string></attribute>
+      <layout class="QHBoxLayout" name="catalogLayout">
+       <item><widget class="QTableWidget" name="booksTable"><property name="minimumSize"><size><width>650</width><height>400</height></size></property></widget></item>
+       <item>
+        <layout class="QVBoxLayout" name="previewLayout">
+         <item><widget class="QLabel" name="coverLabel"><property name="minimumSize"><size><width>190</width><height>250</height></size></property><property name="maximumSize"><size><width>230</width><height>280</height></size></property><property name="text"><string>Выберите книгу</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string>background: #edf2f5; border: 1px solid #9aabb8;</string></property></widget></item>
+         <item><widget class="QLabel" name="descriptionTitle"><property name="text"><string>Описание:</string></property><property name="styleSheet"><string>font-weight: bold;</string></property></widget></item>
+         <item><widget class="QLabel" name="descriptionLabel"><property name="text"><string>Описание книги появится здесь.</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+         <item><spacer name="previewSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="loansTab"><attribute name="title"><string>Выдачи</string></attribute>
+      <layout class="QVBoxLayout" name="loansLayout">
+       <item><widget class="QLabel" name="loansInfoLabel"><property name="text"><string>История выдач. Выберите строку и нажмите «Вернуть книгу».</string></property></widget></item>
+       <item><widget class="QTableWidget" name="loansTable"/></item>
+       <item><widget class="QPushButton" name="returnButton"><property name="text"><string>Вернуть книгу</string></property></widget></item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="statisticsTab"><attribute name="title"><string>Статистика</string></attribute>
+      <layout class="QFormLayout" name="statisticsLayout">
+       <item row="0" column="0"><widget class="QLabel" name="labelBooks"><property name="text"><string>Разных наименований:</string></property></widget></item>
+       <item row="0" column="1"><widget class="QLabel" name="booksCountLabel"><property name="text"><string>0</string></property></widget></item>
+       <item row="1" column="0"><widget class="QLabel" name="labelCopies"><property name="text"><string>Всего экземпляров:</string></property></widget></item>
+       <item row="1" column="1"><widget class="QLabel" name="copiesCountLabel"><property name="text"><string>0</string></property></widget></item>
+       <item row="2" column="0"><widget class="QLabel" name="labelAvailable"><property name="text"><string>Доступно:</string></property></widget></item>
+       <item row="2" column="1"><widget class="QLabel" name="availableCountLabel"><property name="text"><string>0</string></property></widget></item>
+       <item row="3" column="0"><widget class="QLabel" name="labelLoans"><property name="text"><string>Активных выдач:</string></property></widget></item>
+       <item row="3" column="1"><widget class="QLabel" name="loansCountLabel"><property name="text"><string>0</string></property></widget></item>
+       <item row="4" column="0"><widget class="QLabel" name="labelReaders"><property name="text"><string>Читателей:</string></property></widget></item>
+       <item row="4" column="1"><widget class="QLabel" name="readersCountLabel"><property name="text"><string>0</string></property></widget></item>
+      </layout>
+     </widget>
+    </widget></item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
